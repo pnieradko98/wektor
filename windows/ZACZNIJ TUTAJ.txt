@@ -1,0 +1,12 @@
+Wektor na Windows 11 x64 — wersja próbna
+Przygotuj mikrofon, internet na czas instalacji, 16 GB RAM i około 15 GB wolnego miejsca.
+
+1. Kliknij pobrany ZIP prawym przyciskiem, wybierz „Wyodrębnij wszystkie”, potem „Wyodrębnij”.
+2. Otwórz wypakowany folder. Kliknij dwa razy „Instaluj.cmd”. Poczekaj na pobranie modeli. Zostaw czarne okno otwarte.
+3. W przeglądarce wpisz „Ile to dwa plus trzy?” i kliknij „Wyślij”. Przy pierwszym pytaniu ładowanie może potrwać.
+4. Aby mówić, kliknij mikrofon, zezwól przeglądarce na dostęp, nagraj pytanie, zakończ nagranie i kliknij „Wyślij”. Gdy przeglądarka wstrzyma głos, kliknij odtwarzanie pod rozmową.
+5. Kolejnym razem kliknij „Uruchom.cmd”. Po instalacji rozmowa działa lokalnie. Aby zakończyć, zamknij kartę i okno Wektora.
+
+Jeśli Windows nie rozpoznaje winget, zainstaluj „Instalator aplikacji” Microsoftu ze sklepu Microsoft Store. Jeśli pobieranie się przerwie, uruchom instalację ponownie.
+Jeśli mikrofon jest zablokowany, otwórz Ustawienia Windows → Prywatność i zabezpieczenia → Mikrofon i sprawdź dostęp dla przeglądarki.
+Ta wersja obejmuje rozmowę tekstową i głosową. Pełny zestaw funkcji edycji macOS jest poza zakresem tej wersji próbnej.

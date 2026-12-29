@@ -1,0 +1,7 @@
+Wektor dla Maca z Apple Silicon, macOS 27.2 lub nowszy. Zalecane 16 GB RAM i 15 GB wolnego miejsca.
+1. Rozpakuj ZIP. Zainstaluj i otwórz Ollama z https://ollama.com/download/mac.
+2. Kliknij dwukrotnie Instaluj.command. Gdy Mac zaproponuje instalację narzędzi Apple, zakończ ją i uruchom Instaluj ponownie.
+3. Zaczekaj na pobranie modeli. Nie zamykaj okna. Program uruchomi się po instalacji.
+4. Kliknij Nagraj pytanie i zezwól na mikrofon. Kliknij ponownie, żeby wysłać nagranie.
+5. Kolejnym razem otwórz Wektor Release z folderu Aplikacje w swoim katalogu domowym.
+To wersja próbna bez notaryzacji Apple. macOS może zablokować pierwsze otwarcie. Głos domyślny w tej paczce to Gosia.
