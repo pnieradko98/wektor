@@ -2,7 +2,7 @@
 
 Wektor to polski asystent głosowy, który prowadzi rozmowę na komputerze użytkownika. Whisper zamienia nagranie na tekst, Qwen3 8B przygotowuje odpowiedź, a Piper odczytuje ją po polsku. Po pobraniu modeli można odłączyć internet.
 
-**[Pobierz wydanie próbne](https://pnieradko.pro/download/)** · [Instrukcja krok po kroku](https://pnieradko.pro/wektor/)
+**[Pobierz na macOS](https://github.com/pnieradko98/wektor/releases/download/v1.0-beta.1/Wektor-macOS.zip) · [Pobierz na Windows](https://github.com/pnieradko98/wektor/releases/download/v1.0-beta.1/Wektor-Windows.zip)** · [Instrukcja instalacji](https://pnieradko.pro/wektor/)
 
 ![Okno rozmowy Wektora na macOS](https://download.pnieradko.pro/wektor-podglad/1.0-beta.1/Wektor-macOS.png)
 
@@ -22,6 +22,4 @@ Zalecane są 16 GB RAM i około 15 GB wolnego miejsca. Małe paczki instalacyjne
 
 **Windows.** Kliknij Wektor-Windows.zip prawym przyciskiem, wybierz **Wyodrębnij wszystkie** i otwórz wypakowany folder. Uruchom Instaluj.cmd i pozostaw okno otwarte. W przeglądarce wpisz pytanie lub nagraj je mikrofonem i kliknij **Wyślij**. Kolejnym razem wystarczy Uruchom.cmd.
 
-## Status wydania
-
-Wersja 1.0-beta.1 jest przeznaczona do testów. Na używanym Macu sprawdzono rozpoznawanie polskiego nagrania, odpowiedź modelu i zapis pliku przez agenta. Osobnej weryfikacji wymagają instalacja na czystym Macu oraz uruchomienie na Windowsie. Pakiet macOS ma podpis ad hoc i nie ma notaryzacji Apple.
+Pakiet macOS ma podpis ad hoc i nie ma notaryzacji Apple.
