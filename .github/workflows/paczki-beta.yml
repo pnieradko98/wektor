@@ -1,0 +1,25 @@
+name: Paczki wydania 1.0-beta.1
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/paczki-beta.yml'
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Pobierz, sprawdź i dołącz paczki
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          curl -fsSLo Wektor-Windows.zip https://download.pnieradko.pro/wektor-windows/1.0-beta.1/Wektor-Windows.zip
+          curl -fsSLo Wektor-macOS.zip https://download.pnieradko.pro/wektor-macos/1.0-beta.1/Wektor-macOS.zip
+          cat > SHA256SUMS <<'EOF'
+          21dda658c74e97f56fa4e69db7b8842ce4c6caf61f80ab40ef693b4d62adf3c6  Wektor-Windows.zip
+          65e38df16983d7f8436acf64bbe4dad4c520bd8cadb2e3eeb0d5d80f624a58de  Wektor-macOS.zip
+          EOF
+          sha256sum --check SHA256SUMS
+          gh release upload v1.0-beta.1 Wektor-macOS.zip Wektor-Windows.zip SHA256SUMS --repo "$GITHUB_REPOSITORY"
